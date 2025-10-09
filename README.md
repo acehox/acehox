@@ -23,6 +23,7 @@ I love the craft of clean architecture - finding that perfect balance between sp
 
 <details>
   <summary><b>🛠️ My tech stack</b></summary>
+  <br />
 
   *Languages*<br />
   ![JavaScript](https://img.shields.io/badge/JavaScript-black?style=flat-square&logo=javascript) 
