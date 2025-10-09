@@ -1,4 +1,4 @@
-## 👋 Hi there, I'm Ved
+## 👋 Hi there, I'm Tom
 
 Full-stack web developer. Building high-impact websites, apps, and SaaS products from Varaždin, Croatia.
   - Building **full-stack web apps**
@@ -101,11 +101,11 @@ I love the craft of clean architecture - finding that perfect balance between sp
   ![WordPress](https://img.shields.io/badge/Wordpress-black?style=flat-square&logo=wordpress) 
   ![Joomla](https://img.shields.io/badge/Joomla-black?style=flat-square&logo=joomla) 
 
-  **Currently learning**  
+  *Currently learning*<br />
   ![NestJS](https://img.shields.io/badge/NestJS-black?style=flat-square&logo=nestjs) 
   ![Python](https://img.shields.io/badge/Python-black?style=flat-square&logo=python) 
 
-  **Things I want to learn**  
+  *Things I want to learn*<br />
   ![C#](https://img.shields.io/badge/C%23-black?style=flat-square&logo=c) 
   ![Solidity](https://img.shields.io/badge/Solidity-black?style=flat-square&logo=solidity) 
   ![Svelte](https://img.shields.io/badge/Svelte-black?style=flat-square&logo=svelte) 
