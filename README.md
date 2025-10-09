@@ -19,11 +19,11 @@ I love the craft of clean architecture - finding that perfect balance between sp
 
 🌱 Continuously learning and empowering others through mentorship and collaboration.
 
-💡 Forever curious. Always learning. Building things that work beautifully under pressure.
+🚀 Dedicated to pushing the boundaries of technology while fostering a culture of excellence.
 
 <details>
-  <summary><b>🛠️ Full Tech Stack</b></summary>
-  
+  <summary><b>🛠️ My tech stack</b></summary>
+
   *Languages*<br />
   ![JavaScript](https://img.shields.io/badge/JavaScript-black?style=flat-square&logo=javascript) 
   ![TypeScript](https://img.shields.io/badge/TypeScript-black?style=flat-square&logo=typescript) 
