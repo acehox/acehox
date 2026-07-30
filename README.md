@@ -3,7 +3,7 @@
 Full-stack web developer. Building high-impact websites, apps, and SaaS products from Varaždin, Croatia.
   - Building **full-stack web apps**
   - Expertly crafting **custom Discord bots** (30+ crafted)
-  - Creator of **[Discord Auto Publisher](https://github.com/Vedinsoh/discord-auto-publisher)** (17k+ servers)
+  - Creator of **[Discord Auto Publisher](https://github.com/acehox/auto-publisher)** (17k+ servers)
   - Founder of **[Official World of Tanks Discord community](https://discord.gg/world-of-tanks)** (260k+ members)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-black?style=flat-square&logo=typescript) 
