@@ -1,6 +1,6 @@
-## 👋 Hi there, I'm Tom
+## 👋 Hi there, I'm Tomislav
 
-Full-stack web developer. Building high-impact websites, apps, and SaaS products from Varaždin, Croatia.
+Full-stack web developer. Building high-impact websites, apps, and SaaS products from Varaždin, Croatia. You can call me Tom.
   - Building **full-stack web apps**
   - Expertly crafting **custom Discord bots** (30+ crafted)
   - Creator of **[Discord Auto Publisher](https://github.com/acehox/auto-publisher)** (17k+ servers)
